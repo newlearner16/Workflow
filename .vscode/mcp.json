@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "reliance-store-playwright": {
+      "type": "stdio",
+      "command": "${env:LOCALAPPDATA}/Programs/nodejs/node.exe",
+      "args": [
+        "${workspaceFolder}/reliance-digital-store-portal/playwright-mcp/dist/server.js"
+      ],
+      "env": {
+        "PORTAL_BASE_URL": "http://localhost:5173",
+        "MCP_ARTIFACTS_DIR": "./artifacts"
+      }
+    }
+  }
+}

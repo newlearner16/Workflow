@@ -1,0 +1,14 @@
+**/node_modules/
+**/dist/
+**/artifacts/
+**/coverage/
+**/playwright-report/
+**/test-results/
+**/.pytest_cache/
+**/__pycache__/
+**/.venv/
+**/venv/
+*.py[cod]
+*.log
+.env*
+!.env.example

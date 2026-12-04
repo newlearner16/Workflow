@@ -1,0 +1,25 @@
+{
+  "name": "reliance-store-playwright-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Playwright MCP server for validating the Reliance Digital Store Operations Portal.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "dev": "tsx src/server.ts",
+    "test": "npm run build && node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.5.0",
+    "pino": "^9.7.0",
+    "playwright": "^1.52.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}
