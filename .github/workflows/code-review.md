@@ -15,11 +15,12 @@ imports:
 
 permissions:
   contents: read
-  copilot-requests: write
 
 tools:
   bash: ["git"]
 ---
+
+This personal repository uses the `COPILOT_GITHUB_TOKEN` Actions secret for Copilot authentication. Configure it with a fine-grained personal access token that has the Copilot Requests permission.
 
 Review the changes associated with this event using the imported Store Operations Code Review instructions.
 
